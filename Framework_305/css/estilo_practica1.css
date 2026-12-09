@@ -1,0 +1,13 @@
+.padre{
+    width: 400px;
+    height: 400px;
+    border: 2px solid blue;
+}
+.hijo{
+    width: 200px;
+    height: 100px;
+    border: 2px solid yellow;
+    left: 20px;
+    top: 20px;
+    position: absolute;
+}

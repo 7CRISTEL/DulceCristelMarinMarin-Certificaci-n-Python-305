@@ -1,0 +1,19 @@
+.tablero {
+    position: relative;
+    width: 560px;
+    height: 560;
+    border: 3px solid black;
+}
+.cuadro {
+    position: absolute;
+    width: 70px;
+    height: 70px;
+}
+.negro {
+    background-color: black;
+    color: white;
+}
+.blanco {
+    background-color: white;
+    color: black;
+}
